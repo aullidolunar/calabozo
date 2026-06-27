@@ -1,0 +1,12 @@
+[environment]
+python-version = "3.10"
+root = ["."]
+
+[rules]
+possibly-unresolved-reference = "warn"
+
+[src]
+exclude = [
+  ".git",
+  "__pycache__"
+]
