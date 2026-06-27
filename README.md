@@ -12,9 +12,9 @@ We must find 3 keys to escape. Keep in mind if you unlock a:
 + Wizard -> win the game
 + Type a coordinate to unlock an object. Ej: a1
 
-## Requirement
+## Requirements
 
-`python 3.10+`
+`python 3.10+`. To know your version of python type: `python --version`.
 
 ## How to play
 
